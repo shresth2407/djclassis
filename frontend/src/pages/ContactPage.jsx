@@ -220,7 +220,7 @@ const FormMap = () => {
           Available for booking
         </p>
         <p className="text-sm text-white">
-          Call early tour date.
+          Call early to lock your date.
         </p>
       </div>
     </div>
