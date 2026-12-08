@@ -220,7 +220,7 @@ const FormMap = () => {
           Availaoking
         </p>
         <p className="text-sm text-white">
-          Call earlyour date.
+          Call early to lock your date.
         </p>
       </div>
     </div>
