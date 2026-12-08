@@ -217,10 +217,10 @@ const FormMap = () => {
       </span>
       <div>
         <p className="font-bold text-[#2b0a03]">
-          Available for booking
+          Availaoking
         </p>
         <p className="text-sm text-white">
-          Call early to lock yte.
+          Call early to lock your date.
         </p>
       </div>
     </div>
