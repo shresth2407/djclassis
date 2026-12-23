@@ -162,7 +162,7 @@ const Hero = () => (
           </div>
 
           <div className="absolute -bottom-6 -left-4 rounded-lg bg-white px-5 py-4 shadow-2xl sm:-left-8" style={{ animation: "floaty 5s ease-in-out infinite" }}>
-            <p className="text-sm font-semibold text-[#ff4f8b]">Book Your Date</p>
+            <p className="text-sm font-semibold text-[#ff4f8b]">Boour Date</p>
             <p className="text-sm font-medium text-black">Home · Road · Stage · Puja</p>
           </div>
         </div>
