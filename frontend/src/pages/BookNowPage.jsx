@@ -209,7 +209,7 @@ const Step = ({ n, title, error, children }) => (
 const field =
   "w-full rounded-xl border border-white/10 bg-[#0d0d0d] px-5 py-4 text-sm text-white placeholder-white/35 outline-none transition-all duration-300 focus:border-[#ff4f8b] focus:shadow-[0_0_0_4px_rgba(255,79,139,.15)]";
 
-/* ───────────── Success screen ───────────── */
+/* ───────────── Succ───── */
 const Success = ({ b, onReset }) => {
   const confetti = useMemo(
     () => Array.from({ length: 26 }).map((_, i) => ({
