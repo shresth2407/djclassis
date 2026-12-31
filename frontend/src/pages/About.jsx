@@ -259,7 +259,7 @@ const Contact = () => (
                 </a>
                 <a href={`https://wa.me/${p.wa}`} target="_blank" rel="noreferrer"
                   className="rounded-full border border-white/20 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:border-[#00b67a] hover:text-[#00b67a]">
-                  Whatpp
+                  WhatsApp
                 </a>
               </div>
             </div>
